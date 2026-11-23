@@ -1,0 +1,11 @@
+{
+  "name": "rc-backup",
+  "private": true,
+  "description": "Backup of the files referenced by the Regeneration Credit contracts",
+  "scripts": {
+    "backup": "node scripts/backup.js"
+  },
+  "dependencies": {
+    "ethers": "6.14.4"
+  }
+}
